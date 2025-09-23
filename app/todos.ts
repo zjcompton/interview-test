@@ -49,10 +49,11 @@ class Todos {
   }
 }
 
-const todosData = [
-  new Todo(crypto.randomUUID(), "Load the todos from the API", false, new Date().toISOString()),
-  new Todo(crypto.randomUUID(), "Add the ability to search for a todo", false, new Date().toISOString()),
+export const todosData = [
+  new Todo(crypto.randomUUID(), "Load the todos from the API", true, new Date().toISOString()),
   new Todo(crypto.randomUUID(), "Add the functionality to complete a todo", false, new Date().toISOString()),
+  new Todo(crypto.randomUUID(), "Add the ability to search for a todo", false, new Date().toISOString()),
+  new Todo(crypto.randomUUID(), "Enable the user to create a new todo", false, new Date().toISOString())
 ];
 
 export const todos = new Todos(todosData);
